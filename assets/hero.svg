@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#081a30"/><stop offset="1" stop-color="#07111f"/>
+  </linearGradient>
+  <linearGradient id="cy" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/>
+  </linearGradient>
+  <pattern id="guil" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M0 12 Q6 0 12 12 T24 12" fill="none" stroke="#1e3a5f" stroke-width="0.6" opacity="0.55"/>
+  </pattern>
+  
+</defs>
+<rect width="1000" height="360" rx="18" fill="url(#bg)"/>
+<circle cx="0" cy="0" r="1.6" fill="#e0f2fe" opacity="0.15"/><circle cx="137" cy="71" r="1" fill="#e0f2fe" opacity="0.25"/><circle cx="274" cy="142" r="1" fill="#e0f2fe" opacity="0.35"/><circle cx="411" cy="213" r="1.6" fill="#e0f2fe" opacity="0.45000000000000007"/><circle cx="548" cy="284" r="1" fill="#e0f2fe" opacity="0.15"/><circle cx="685" cy="355" r="1" fill="#e0f2fe" opacity="0.25"/><circle cx="822" cy="66" r="1.6" fill="#e0f2fe" opacity="0.35"/><circle cx="959" cy="137" r="1" fill="#e0f2fe" opacity="0.45000000000000007"/><circle cx="96" cy="208" r="1" fill="#e0f2fe" opacity="0.15"/><circle cx="233" cy="279" r="1.6" fill="#e0f2fe" opacity="0.25"/><circle cx="370" cy="350" r="1" fill="#e0f2fe" opacity="0.35"/><circle cx="507" cy="61" r="1" fill="#e0f2fe" opacity="0.45000000000000007"/><circle cx="644" cy="132" r="1.6" fill="#e0f2fe" opacity="0.15"/><circle cx="781" cy="203" r="1" fill="#e0f2fe" opacity="0.25"/><circle cx="918" cy="274" r="1" fill="#e0f2fe" opacity="0.35"/><circle cx="55" cy="345" r="1.6" fill="#e0f2fe" opacity="0.45000000000000007"/><circle cx="192" cy="56" r="1" fill="#e0f2fe" opacity="0.15"/><circle cx="329" cy="127" r="1" fill="#e0f2fe" opacity="0.25"/><circle cx="466" cy="198" r="1.6" fill="#e0f2fe" opacity="0.35"/><circle cx="603" cy="269" r="1" fill="#e0f2fe" opacity="0.45000000000000007"/><circle cx="740" cy="340" r="1" fill="#e0f2fe" opacity="0.15"/><circle cx="877" cy="51" r="1.6" fill="#e0f2fe" opacity="0.25"/><circle cx="14" cy="122" r="1" fill="#e0f2fe" opacity="0.35"/><circle cx="151" cy="193" r="1" fill="#e0f2fe" opacity="0.45000000000000007"/><circle cx="288" cy="264" r="1.6" fill="#e0f2fe" opacity="0.15"/><circle cx="425" cy="335" r="1" fill="#e0f2fe" opacity="0.25"/><circle cx="562" cy="46" r="1" fill="#e0f2fe" opacity="0.35"/><circle cx="699" cy="117" r="1.6" fill="#e0f2fe" opacity="0.45000000000000007"/><circle cx="836" cy="188" r="1" fill="#e0f2fe" opacity="0.15"/><circle cx="973" cy="259" r="1" fill="#e0f2fe" opacity="0.25"/><circle cx="110" cy="330" r="1.6" fill="#e0f2fe" opacity="0.35"/><circle cx="247" cy="41" r="1" fill="#e0f2fe" opacity="0.45000000000000007"/><circle cx="384" cy="112" r="1" fill="#e0f2fe" opacity="0.15"/><circle cx="521" cy="183" r="1.6" fill="#e0f2fe" opacity="0.25"/><circle cx="658" cy="254" r="1" fill="#e0f2fe" opacity="0.35"/><circle cx="795" cy="325" r="1" fill="#e0f2fe" opacity="0.45000000000000007"/><circle cx="932" cy="36" r="1.6" fill="#e0f2fe" opacity="0.15"/><circle cx="69" cy="107" r="1" fill="#e0f2fe" opacity="0.25"/><circle cx="206" cy="178" r="1" fill="#e0f2fe" opacity="0.35"/><circle cx="343" cy="249" r="1.6" fill="#e0f2fe" opacity="0.45000000000000007"/><circle cx="480" cy="320" r="1" fill="#e0f2fe" opacity="0.15"/><circle cx="617" cy="31" r="1" fill="#e0f2fe" opacity="0.25"/><circle cx="754" cy="102" r="1.6" fill="#e0f2fe" opacity="0.35"/><circle cx="891" cy="173" r="1" fill="#e0f2fe" opacity="0.45000000000000007"/><circle cx="28" cy="244" r="1" fill="#e0f2fe" opacity="0.15"/><circle cx="165" cy="315" r="1.6" fill="#e0f2fe" opacity="0.25"/><circle cx="302" cy="26" r="1" fill="#e0f2fe" opacity="0.35"/><circle cx="439" cy="97" r="1" fill="#e0f2fe" opacity="0.45000000000000007"/><circle cx="576" cy="168" r="1.6" fill="#e0f2fe" opacity="0.15"/><circle cx="713" cy="239" r="1" fill="#e0f2fe" opacity="0.25"/><circle cx="850" cy="310" r="1" fill="#e0f2fe" opacity="0.35"/><circle cx="987" cy="21" r="1.6" fill="#e0f2fe" opacity="0.45000000000000007"/><circle cx="124" cy="92" r="1" fill="#e0f2fe" opacity="0.15"/><circle cx="261" cy="163" r="1" fill="#e0f2fe" opacity="0.25"/><circle cx="398" cy="234" r="1.6" fill="#e0f2fe" opacity="0.35"/><circle cx="535" cy="305" r="1" fill="#e0f2fe" opacity="0.45000000000000007"/><circle cx="672" cy="16" r="1" fill="#e0f2fe" opacity="0.15"/><circle cx="809" cy="87" r="1.6" fill="#e0f2fe" opacity="0.25"/><circle cx="946" cy="158" r="1" fill="#e0f2fe" opacity="0.35"/><circle cx="83" cy="229" r="1" fill="#e0f2fe" opacity="0.45000000000000007"/>
+<path d="M700 330 C 760 300, 820 260, 860 200 S 930 90, 990 40" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="6 9" opacity="0.45"/>
+<g>
+  <path d="M14,0 L6,-3 L-2,-13 L-6,-13 L-2,-3 L-11,-2.5 L-15,-7 L-18,-7 L-16,0 L-18,7 L-15,7 L-11,2.5 L-2,3 L-6,13 L-2,13 L6,3 Z" fill="#22d3ee"/>
+  <animateMotion dur="9s" repeatCount="indefinite" rotate="auto" path="M700 330 C 760 300, 820 260, 860 200 S 930 90, 990 40"/>
+</g>
+<!-- passaporte -->
+<g transform="translate(70 48) rotate(-6 120 135)">
+  <rect x="8" y="8" width="230" height="270" rx="14" fill="#020812" opacity="0.6"/>
+  <rect width="230" height="270" rx="14" fill="#0d2747" stroke="#22d3ee" stroke-width="2"/>
+  <rect x="10" y="10" width="210" height="250" rx="9" fill="none" stroke="#7dd3fc" stroke-width="0.8" opacity="0.5"/>
+  <text x="115" y="52" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" letter-spacing="4" fill="#7dd3fc">REPÚBLICA DO CÓDIGO</text>
+  <g fill="none" stroke="#22d3ee" stroke-width="2">
+  <circle cx="115" cy="130" r="44"/>
+  <ellipse cx="115" cy="130" rx="19.8" ry="44"/>
+  <line x1="115" y1="86" x2="115" y2="174"/>
+  <line x1="71" y1="130" x2="159" y2="130"/>
+  <path d="M76.72 108.0 Q115 113.28 153.28 108.0"/>
+  <path d="M76.72 152.0 Q115 146.72 153.28 152.0"/>
+</g>
+  <text x="115" y="214" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#e0f2fe">PASSAPORTE</text>
+  <text x="115" y="238" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" letter-spacing="1.5" fill="#22d3ee">QA · AUTOMAÇÃO · DESIGN</text>
+</g>
+<!-- texto -->
+<text x="380" y="110" font-family="'Courier New', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" letter-spacing="3" fill="#22d3ee">// OLÁ, VIAJANTE! EU SOU A</text>
+<text x="378" y="168" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="800" fill="#e0f2fe">Gabi Dias</text>
+<text x="380" y="208" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#7dd3fc">QA Tester em rota para a automação de testes</text>
+<text x="380" y="238" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#7dd3fc">e para o design. Partindo do Brasil.</text>
+<g transform="translate(380 268)">
+  <rect width="290" height="36" rx="18" fill="none" stroke="#22d3ee" stroke-width="1.5"/>
+  <circle cx="22" cy="18" r="6" fill="#22d3ee">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="38" y="24" font-family="'Courier New', Consolas, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#e0f2fe">ABERTA A OPORTUNIDADES</text>
+</g>
+
+</svg>

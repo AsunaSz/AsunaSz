@@ -1,28 +1,64 @@
-<h1 align="center">🌟Hi, I'm Gabi 🌟</h1>
-<h3 align="center">𝓐 𝓹𝓪𝓼𝓼𝓲𝓸𝓷𝓪𝓽𝓮 𝓯𝓻𝓸𝓷𝓽𝓮𝓷𝓭 𝓭𝓮𝓿𝓮𝓵𝓸𝓹𝓮𝓻 𝓯𝓻𝓸𝓶 𝓑𝓻𝓪𝔃𝓲𝓵</h3>
+<div align="center">
 
+<a href="https://www.linkedin.com/in/gabrielarodriguesdias">
+  <img src="assets/hero.svg" width="100%" alt="Passaporte da Gabi Dias: QA Tester em rota para a automação de testes e o design"/>
+</a>
 
-- 📫 How to reach me **www.linkedin.com/in/gabrielarodriguesdias**
+<br/><br/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/gabrielarodriguesdias" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/gabrielarodriguesdias" height="30" width="40" /></a>
-</p>
+<img src="assets/identificacao.svg" width="100%" alt="Página de identificação: Gabriela Rodrigues Dias, QA Tester e Designer, Brasil, aberta a oportunidades"/>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a>  <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+</div>
 
+## ✈️ Sobre a viajante
 
+Oi! Eu sou a **Gabi**, QA Tester do Brasil. Comecei minha jornada testando software em um estágio e agora estou na fase de **aperfeiçoamento em testes e automação**, enquanto **estudo design** para unir as duas coisas: garantir que um produto funcione e que ele seja bonito de usar.
 
+- 🔎 Curto encontrar o bug antes do usuário
+- 🤖 Estudando automação de testes
+- 🎨 Design gráfico é a minha outra metade (Photoshop e Illustrator)
+- 🌎 Inglês e espanhol nível B2
+- 💼 **Em busca de uma nova oportunidade em QA**
 
+<div align="center">
 
+<br/>
 
-- Name: Gabriela
-- Loves: travel, games, dance and peace 𓆩✧𓆪
-- I’m currently learning English Language and Spanish - LV -> Fluent
-- Hobby's: Graphic Design, Web Development, Dance, Boxe and Muay Thai ;)!!
+<img src="assets/carimbos.svg" width="100%" alt="Carimbos de skills: testes manuais, casos de teste, HTML5, CSS3, JavaScript, PHP, Unity, Photoshop, Illustrator; em processo: automação de testes, Git e GitHub, UI Design"/>
 
-<!---
-AsunaSz/AsunaSz is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+</div>
+
+## 🎫 Próximos voos (projetos)
+
+Meus projetos estão saindo do hangar. Cada cartão vai virar um link assim que o voo decolar.
+
+<div align="center">
+
+<img src="assets/voo-portfolio.svg" width="49%" alt="Voo GD01: Portfólio Web"/>
+<img src="assets/voo-cypress.svg" width="49%" alt="Voo GD02: Testes E2E automatizados com Cypress"/>
+<img src="assets/voo-timer.svg" width="49%" alt="Voo GD03: Timer de rounds para Muay Thai e boxe"/>
+<img src="assets/voo-unity.svg" width="49%" alt="Voo GD04: Minigame em Unity"/>
+
+<br/><br/>
+
+<img src="assets/mapa.svg" width="100%" alt="Mapa da rota: Faculdade, Estágio em QA, Aperfeiçoamento em automação e design (você está aqui), próximo destino: nova vaga"/>
+
+<br/><br/>
+
+<img src="assets/bagagem.svg" width="100%" alt="Bagagem de mão: dança, Muay Thai, boxe, games, viagens e design gráfico"/>
+
+</div>
+
+## 📬 Vamos embarcar juntos?
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/gabrielarodriguesdias">
+  <img src="assets/btn-linkedin.svg" height="64" alt="LinkedIn"/>
+</a>
+
+<br/><br/>
+
+<sub>Obrigada pela visita, volte sempre! ✈️</sub>
+
+</div>

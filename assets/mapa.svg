@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#081a30"/><stop offset="1" stop-color="#07111f"/>
+  </linearGradient>
+  <linearGradient id="cy" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/>
+  </linearGradient>
+  <pattern id="guil" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M0 12 Q6 0 12 12 T24 12" fill="none" stroke="#1e3a5f" stroke-width="0.6" opacity="0.55"/>
+  </pattern>
+  
+</defs>
+<rect width="1000" height="270" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="998" height="268" rx="17" fill="none" stroke="#1e3a5f" stroke-width="2"/>
+<text x="40" y="40" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" letter-spacing="4" fill="#22d3ee">MAPA DA ROTA · JORNADA</text>
+<path d="M110 150 Q240 70 370 110 T630 150" fill="none" stroke="url(#cy)" stroke-width="3"/>
+<path d="M630 150 Q770 60 890 120" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="7 8" opacity="0.6"/>
+<g><path d="M14,0 L6,-3 L-2,-13 L-6,-13 L-2,-3 L-11,-2.5 L-15,-7 L-18,-7 L-16,0 L-18,7 L-15,7 L-11,2.5 L-2,3 L-6,13 L-2,13 L6,3 Z" fill="#22d3ee"/><animateMotion dur="5s" repeatCount="indefinite" rotate="auto" path="M630 150 Q770 60 890 120"/></g>
+
+<circle cx="110" cy="150" r="9" fill="#22d3ee" stroke="#22d3ee" stroke-width="3"/>
+<text x="110" y="194" text-anchor="middle" font-family="'Courier New', Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#22d3ee">ESCALA 1</text>
+<text x="110" y="218" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#e0f2fe">Faculdade</text>
+<text x="110" y="239" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7dd3fc">Projetos em grupo</text>
+<circle cx="370" cy="110" r="9" fill="#22d3ee" stroke="#22d3ee" stroke-width="3"/>
+<text x="370" y="154" text-anchor="middle" font-family="'Courier New', Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#22d3ee">ESCALA 2</text>
+<text x="370" y="178" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#e0f2fe">Estágio em QA</text>
+<text x="370" y="199" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7dd3fc">Tester de software</text><circle cx="630" cy="150" r="16" fill="none" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="12;22;12" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="630" cy="150" r="9" fill="#22d3ee" stroke="#22d3ee" stroke-width="3"/>
+<text x="630" y="194" text-anchor="middle" font-family="'Courier New', Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#22d3ee">VOCÊ ESTÁ AQUI</text>
+<text x="630" y="218" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#e0f2fe">Aperfeiçoamento</text>
+<text x="630" y="239" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7dd3fc">Automação + design</text>
+<circle cx="890" cy="120" r="9" fill="#07111f" stroke="#94a3b8" stroke-width="3"/>
+<text x="890" y="164" text-anchor="middle" font-family="'Courier New', Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#94a3b8">PRÓXIMO DESTINO</text>
+<text x="890" y="188" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#e0f2fe">Nova vaga</text>
+<text x="890" y="209" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7dd3fc">Em busca</text>
+</svg>
