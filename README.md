@@ -93,9 +93,11 @@ Meus projetos estão saindo do hangar. Cada cartão vai virar um link assim que 
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/gabrielarodriguesdias">
-  <img src="assets/btn-linkedin.svg" height="64" alt="LinkedIn"/>
-</a>
+<a href="https://www.linkedin.com/in/gabrielarodriguesdias"><img src="assets/btn-linkedin.svg" height="64" alt="LinkedIn"/></a>
+<a href="mailto:gabrieladias120702@gmail.com"><img src="assets/btn-email.svg" height="64" alt="E-mail: gabrieladias120702@gmail.com"/></a>
+<a href="https://wa.me/5592981231077"><img src="assets/btn-whatsapp.svg" height="64" alt="WhatsApp: +55 92 98123-1077"/></a>
+
+<sub>📧 gabrieladias120702@gmail.com · 📱 +55 92 98123-1077</sub>
 
 <br/><br/>
 
