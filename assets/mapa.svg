@@ -14,24 +14,32 @@
 <rect width="1000" height="270" rx="18" fill="url(#bg)"/>
 <rect x="1" y="1" width="998" height="268" rx="17" fill="none" stroke="#1e3a5f" stroke-width="2"/>
 <text x="40" y="40" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" letter-spacing="4" fill="#22d3ee">MAPA DA ROTA · JORNADA</text>
-<path d="M110 150 Q240 70 370 110 T630 150" fill="none" stroke="url(#cy)" stroke-width="3"/>
-<path d="M630 150 Q770 60 890 120" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="7 8" opacity="0.6"/>
-<g><path d="M14,0 L6,-3 L-2,-13 L-6,-13 L-2,-3 L-11,-2.5 L-15,-7 L-18,-7 L-16,0 L-18,7 L-15,7 L-11,2.5 L-2,3 L-6,13 L-2,13 L6,3 Z" fill="#22d3ee"/><animateMotion dur="5s" repeatCount="indefinite" rotate="auto" path="M630 150 Q770 60 890 120"/></g>
+<path d="M85 150 Q170 70 255 105 Q340 70 425 150 Q510 70 595 105 Q680 70 765 150" fill="none" stroke="url(#cy)" stroke-width="3"/>
+<path d="M765 150 Q845 50 925 110" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="7 8" opacity="0.6"/>
+<g><path d="M14,0 L6,-3 L-2,-13 L-6,-13 L-2,-3 L-11,-2.5 L-15,-7 L-18,-7 L-16,0 L-18,7 L-15,7 L-11,2.5 L-2,3 L-6,13 L-2,13 L6,3 Z" fill="#22d3ee"/><animateMotion dur="5s" repeatCount="indefinite" rotate="auto" path="M765 150 Q845 50 925 110"/></g>
 
-<circle cx="110" cy="150" r="9" fill="#22d3ee" stroke="#22d3ee" stroke-width="3"/>
-<text x="110" y="194" text-anchor="middle" font-family="'Courier New', Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#22d3ee">ESCALA 1</text>
-<text x="110" y="218" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#e0f2fe">Faculdade</text>
-<text x="110" y="239" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7dd3fc">Projetos em grupo</text>
-<circle cx="370" cy="110" r="9" fill="#22d3ee" stroke="#22d3ee" stroke-width="3"/>
-<text x="370" y="154" text-anchor="middle" font-family="'Courier New', Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#22d3ee">ESCALA 2</text>
-<text x="370" y="178" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#e0f2fe">Estágio em QA</text>
-<text x="370" y="199" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7dd3fc">Tester de software</text><circle cx="630" cy="150" r="16" fill="none" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="12;22;12" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="630" cy="150" r="9" fill="#22d3ee" stroke="#22d3ee" stroke-width="3"/>
-<text x="630" y="194" text-anchor="middle" font-family="'Courier New', Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#22d3ee">VOCÊ ESTÁ AQUI</text>
-<text x="630" y="218" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#e0f2fe">Aperfeiçoamento</text>
-<text x="630" y="239" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7dd3fc">Automação + design</text>
-<circle cx="890" cy="120" r="9" fill="#07111f" stroke="#94a3b8" stroke-width="3"/>
-<text x="890" y="164" text-anchor="middle" font-family="'Courier New', Consolas, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#94a3b8">PRÓXIMO DESTINO</text>
-<text x="890" y="188" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#e0f2fe">Nova vaga</text>
-<text x="890" y="209" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#7dd3fc">Em busca</text>
+<circle cx="85" cy="150" r="8" fill="#22d3ee" stroke="#22d3ee" stroke-width="3"/>
+<text x="85" y="190" text-anchor="middle" font-family="'Courier New', Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#22d3ee">2021</text>
+<text x="85" y="212" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e0f2fe">NBN Telecom</text>
+<text x="85" y="231" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#7dd3fc">Suporte N1/N2</text>
+<circle cx="255" cy="105" r="8" fill="#22d3ee" stroke="#22d3ee" stroke-width="3"/>
+<text x="255" y="145" text-anchor="middle" font-family="'Courier New', Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#22d3ee">2023</text>
+<text x="255" y="167" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e0f2fe">Lisboa · NOS</text>
+<text x="255" y="186" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#7dd3fc">Atendimento</text>
+<circle cx="425" cy="150" r="8" fill="#22d3ee" stroke="#22d3ee" stroke-width="3"/>
+<text x="425" y="190" text-anchor="middle" font-family="'Courier New', Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#22d3ee">2023</text>
+<text x="425" y="212" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e0f2fe">Akto</text>
+<text x="425" y="231" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#7dd3fc">Suporte N1</text>
+<circle cx="595" cy="105" r="8" fill="#22d3ee" stroke="#22d3ee" stroke-width="3"/>
+<text x="595" y="145" text-anchor="middle" font-family="'Courier New', Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#22d3ee">2024–2026</text>
+<text x="595" y="167" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e0f2fe">SIDIA · Samsung</text>
+<text x="595" y="186" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#7dd3fc">QA / Testes</text><circle cx="765" cy="150" r="16" fill="none" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="12;22;12" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="765" cy="150" r="8" fill="#22d3ee" stroke="#22d3ee" stroke-width="3"/>
+<text x="765" y="190" text-anchor="middle" font-family="'Courier New', Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#22d3ee">VOCÊ ESTÁ AQUI</text>
+<text x="765" y="212" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e0f2fe">Aperfeiçoamento</text>
+<text x="765" y="231" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#7dd3fc">Automação + design</text>
+<circle cx="925" cy="110" r="8" fill="#07111f" stroke="#94a3b8" stroke-width="3"/>
+<text x="925" y="150" text-anchor="middle" font-family="'Courier New', Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#94a3b8">PRÓXIMO</text>
+<text x="925" y="172" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#e0f2fe">Nova vaga</text>
+<text x="925" y="191" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#7dd3fc">Em busca</text>
 </svg>

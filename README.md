@@ -1,30 +1,70 @@
 <div align="center">
 
 <a href="https://www.linkedin.com/in/gabrielarodriguesdias">
-  <img src="assets/hero.svg" width="100%" alt="Passaporte da Gabi Dias: QA Tester em rota para a automação de testes e o design"/>
+  <img src="assets/hero.svg" width="100%" alt="Passaporte da Gabi Dias: 2 anos de QA em projetos Samsung e bagagem em redes e infra"/>
 </a>
 
 <br/><br/>
 
-<img src="assets/identificacao.svg" width="100%" alt="Página de identificação: Gabriela Rodrigues Dias, QA Tester e Designer, Brasil, aberta a oportunidades"/>
+<img src="assets/identificacao.svg" width="100%" alt="Página de identificação: Gabriela Rodrigues Dias, QA Tester, Redes e Infra, São Paulo, Engenharia de Software na La Salle, aberta a oportunidades"/>
 
 </div>
 
 ## ✈️ Sobre a viajante
 
-Oi! Eu sou a **Gabi**, QA Tester do Brasil. Comecei minha jornada testando software em um estágio e agora estou na fase de **aperfeiçoamento em testes e automação**, enquanto **estudo design** para unir as duas coisas: garantir que um produto funcione e que ele seja bonito de usar.
+Oi! Eu sou a **Gabi**, QA Tester e estudante de **Engenharia de Software** (La Salle, 6º semestre). Passei **2 anos testando software em projetos para a Samsung** no SIDIA e, antes disso, construí minha base em **redes e infraestrutura** como suporte técnico em provedores de internet (FTTH/GPON, MikroTik, Zabbix), além de uma temporada atendendo clientes em Lisboa.
 
-- 🔎 Curto encontrar o bug antes do usuário
-- 🤖 Estudando automação de testes
-- 🎨 Design gráfico é a minha outra metade (Photoshop e Illustrator)
+- 🔎 Testes funcionais, de regressão, performance e segurança em Android
+- 🤖 Automação de testes com Python + ADB e estrutura tipo device farm
+- 🌐 Redes e infra: MikroTik, Zabbix, OLT/ONU, OSPF e DHCP
+- 🎨 Estudando design (Photoshop e Illustrator)
 - 🌎 Inglês e espanhol nível B2
-- 💼 **Em busca de uma nova oportunidade em QA**
+- 💼 **Em busca de uma nova oportunidade em QA** (remoto, híbrido ou presencial · São Paulo/SP)
+
+## 🛂 Vistos de trabalho (experiência)
+
+<div align="center">
+
+<img src="assets/xp-sidia.svg" width="100%" alt="SIDIA, projetos Samsung: estágio em testes de software e QA, set/2024 a set/2026"/>
+<img src="assets/xp-akto.svg" width="100%" alt="Akto Tecnologia: suporte técnico N1, dez/2023 a ago/2024"/>
+<img src="assets/xp-nos.svg" width="100%" alt="WTF, operadora NOS: suporte técnico ao cliente em Lisboa, mar/2023 a mai/2023"/>
+<img src="assets/xp-nbn.svg" width="100%" alt="NBN Telecom: suporte técnico N1/N2, jul/2021 a jan/2023"/>
+
+</div>
+
+<details>
+<summary><b>📄 Versão em texto da experiência</b></summary>
+
+**SIDIA · projetos Samsung** · Estágio em Testes de Software / QA · set/2024 – set/2026 · Manaus/AM
+- Testes funcionais, de regressão, usabilidade, performance, segurança e unitários em dispositivos Android
+- Automação em Python + ADB controlando aparelhos físicos e preenchendo automaticamente a planilha de resultados
+- Participação na implementação de uma estrutura tipo device farm (~20 hosts com 40 portas USB cada)
+- Registro e acompanhamento de bugs no Jira, com foco em reprodutibilidade; ciclo de regressão + atualização em ~1 dia
+- Curadoria e rotulagem de datasets de imagem para projetos de IA
+
+**Akto Tecnologia** · Suporte Técnico N1 · dez/2023 – ago/2024 · Manaus/AM
+- Troubleshooting de conectividade e performance em clientes FTTH
+- Configuração de MikroTik via WinBox: PPPoE, VLAN, firewall e NAT
+- Criação de itens e triggers no Zabbix para onboarding de clientes e circuitos
+- Monitoramento de incidentes, análise de causa raiz e documentação de soluções
+
+**WTF · operadora NOS** · Suporte Técnico ao Cliente · mar/2023 – mai/2023 · Lisboa, Portugal
+- Atendimento presencial a clientes de toda a Europa, inclusive em inglês
+- Configuração de chips e planos de acordo com a necessidade de cada cliente
+
+**NBN Telecom** · Suporte Técnico N1/N2 · jul/2021 – jan/2023 · Manaus/AM
+- Provisionamento de ONU em OLTs Furukawa e Fiberhome (GPON/FTTH)
+- Configuração de roteadores MikroTik, switches e equipamentos Intelbras
+- Atuação com OSPF e DHCP e monitoramento preventivo com Zabbix
+- Criação do material de treinamento da ferramenta Intelbras usado pelo time
+
+</details>
 
 <div align="center">
 
 <br/>
 
-<img src="assets/carimbos.svg" width="100%" alt="Carimbos de skills: testes manuais, casos de teste, HTML5, CSS3, JavaScript, PHP, Unity, Photoshop, Illustrator; em processo: automação de testes, Git e GitHub, UI Design"/>
+<img src="assets/carimbos.svg" width="100%" alt="Carimbos de skills: testes, Python + ADB, Jira, Git, MikroTik, Zabbix, FTTH/GPON, OSPF/DHCP, HTML5, CSS3, JavaScript, PHP, Photoshop, Illustrator, Unity, Scrum; em processo: Cypress e UI Design"/>
 
 </div>
 
@@ -41,7 +81,7 @@ Meus projetos estão saindo do hangar. Cada cartão vai virar um link assim que 
 
 <br/><br/>
 
-<img src="assets/mapa.svg" width="100%" alt="Mapa da rota: Faculdade, Estágio em QA, Aperfeiçoamento em automação e design (você está aqui), próximo destino: nova vaga"/>
+<img src="assets/mapa.svg" width="100%" alt="Mapa da rota: NBN Telecom (2021), Lisboa NOS (2023), Akto (2023), SIDIA Samsung (2024–2026), aperfeiçoamento (você está aqui), próximo destino: nova vaga"/>
 
 <br/><br/>
 

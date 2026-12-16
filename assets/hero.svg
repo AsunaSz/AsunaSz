@@ -38,8 +38,8 @@
 <!-- texto -->
 <text x="380" y="110" font-family="'Courier New', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" letter-spacing="3" fill="#22d3ee">// OLÁ, VIAJANTE! EU SOU A</text>
 <text x="378" y="168" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="800" fill="#e0f2fe">Gabi Dias</text>
-<text x="380" y="208" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#7dd3fc">QA Tester em rota para a automação de testes</text>
-<text x="380" y="238" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#7dd3fc">e para o design. Partindo do Brasil.</text>
+<text x="380" y="208" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#7dd3fc">2 anos de QA em projetos Samsung</text>
+<text x="380" y="238" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#7dd3fc">+ bagagem em redes e infra.</text>
 <g transform="translate(380 268)">
   <rect width="290" height="36" rx="18" fill="none" stroke="#22d3ee" stroke-width="1.5"/>
   <circle cx="22" cy="18" r="6" fill="#22d3ee">
